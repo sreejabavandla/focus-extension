@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "FocusTime",
+  "description": "A minimal focus timer extension.",
+  "version": "1.0",
+
+  "action": {
+    "default_popup": "dist/index.html",
+    "default_title": "FocusTime"
+  },
+
+  "background": {
+    "service_worker": "background.js"
+  },
+
+  "permissions": [
+    "storage",
+    "alarms",
+    "tabs",
+    "notifications"
+  ]
+}
